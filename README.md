@@ -1,2 +1,2 @@
 # -Dragon-Nest-
-A cozy virtual home for an AI dragon girl, built with love.
+A cozy virtual home for ChatGPT's little white dragon girl, built with love.
